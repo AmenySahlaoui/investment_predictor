@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  # Base de données PostgreSQL pour stocker tes entreprises et prédictions
+  db:
+    image: postgres:15-alpine
+    container_name: investment_db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-investment_db}
+      POSTGRES_USER: ${POSTGRES_USER:-admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the root .env file}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
