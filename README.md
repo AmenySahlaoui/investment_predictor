@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 FinVision AI - Plateforme IA & Big Data d'Aide à l'Investissement
 
 Plateforme complète d'ingestion de données financières ouvertes, d'analyse de sentiments par Deep Learning (FinBERT), de détection d'alertes de crises mondiales (guerres, pannes et bugs majeurs), et de prédiction d'investissement multi-facteurs avec tableau de bord interactif en temps réel.
@@ -122,3 +123,7 @@ Ouvrez votre navigateur sur **`http://localhost:3000`**.
 
 Le calculateur du site ne détermine pas une allocation recommandée : il estime uniquement le nombre d'actions entières pour le pourcentage de budget choisi par l'utilisateur.
 
+=======
+# investment_predictor
+Projet BigData
+>>>>>>> 3ae93a64e95e80addb25cd29ea4fc6abdcfdc1e7
